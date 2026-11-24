@@ -178,10 +178,16 @@ Little bit of algorithms fun
 │   └── 853.Car-Fleet
 │       └── car-fleet.py
 ├── trees
+│   ├── 105.Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal
+│   │   └── construct-btree-from-preorder-and-postorder-traversal.py
 │   ├── 1448.Count-Good-Nodes-in-Binary-Tree
 │   │   └── 1448.count-good-nodes-in-binary-tree.java
-│   └── 572.Subtree-of-Another-Tree
-│       └── subtree-of-another-tree.py
+│   ├── 230.Kth-Smallest-Element-in-a-BST
+│   │   └── kth-smallest-element-in-a-bst.py
+│   ├── 572.Subtree-of-Another-Tree
+│   │   └── subtree-of-another-tree.py
+│   └── 98.Validate-Binary-Search-Tree
+│       └── validate-binary-search-tree.py
 ├── tries
 │   ├── 208.Implement-Trie-(Prefix-Tree)
 │   │   └── implement-trie-prefix-tree.py
@@ -192,4 +198,4 @@ Little bit of algorithms fun
 │       └── trapping-rain-water.py
 └── update-directory
 
-81 directories, 74 files
+84 directories, 77 files
