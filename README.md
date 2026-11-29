@@ -57,6 +57,8 @@ Little bit of algorithms fun
 │   └── 91.Decode-Ways
 │       └── decode-ways.java
 ├── 2D-DP
+│   ├── 1143.Longest-Common-Subsequence
+│   │   └── longest-subsequence.py
 │   └── 62.Unique-Paths
 │       ├── bottom-up-unique-paths.py
 │       ├── unique-paths.go
@@ -199,4 +201,4 @@ Little bit of algorithms fun
 │       └── trapping-rain-water.py
 └── update-directory
 
-84 directories, 78 files
+85 directories, 79 files
