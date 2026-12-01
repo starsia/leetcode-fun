@@ -197,8 +197,10 @@ Little bit of algorithms fun
 │   └── 211.Design-Add-and-Search-Words-Data-Structure
 │       └── design-add-and-search-words-data-structure.py
 ├── two-pointers
+│   ├── 15.3-Sum
+│   ├── 3-sum.py
 │   └── 42.Trapping-Rain-Water
 │       └── trapping-rain-water.py
 └── update-directory
 
-85 directories, 79 files
+86 directories, 80 files
