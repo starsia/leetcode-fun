@@ -198,7 +198,7 @@ Little bit of algorithms fun
 │       └── design-add-and-search-words-data-structure.py
 ├── two-pointers
 │   ├── 15.3-Sum
-│   ├── 3-sum.py
+│   │   └── 3-sum.py
 │   └── 42.Trapping-Rain-Water
 │       └── trapping-rain-water.py
 └── update-directory
