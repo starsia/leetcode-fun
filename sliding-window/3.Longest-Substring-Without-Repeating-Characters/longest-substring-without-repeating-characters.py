@@ -1,5 +1,6 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
+	# alternatively a hashmap with the indexes as values also work
         substring = set()
         left = 0
         max_length = 0
