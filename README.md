@@ -59,6 +59,8 @@ Little bit of algorithms fun
 ├── 2D-DP
 │   ├── 1143.Longest-Common-Subsequence
 │   │   └── longest-subsequence.py
+│   ├── 494.Target-Sum
+│   │   └── target-sum.py
 │   ├── 518.Coin-Change-II
 │   │   └── coin-change-ii.py
 │   └── 62.Unique-Paths
@@ -208,4 +210,4 @@ Little bit of algorithms fun
 │       └── trapping-rain-water.py
 └── update-directory
 
-88 directories, 83 files
+89 directories, 84 files
