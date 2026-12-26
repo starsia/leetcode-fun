@@ -59,6 +59,8 @@ Little bit of algorithms fun
 ├── 2D-DP
 │   ├── 1143.Longest-Common-Subsequence
 │   │   └── longest-subsequence.py
+│   ├── 329.Longest-Increasing-Path-in-a-Matrix
+│   │   └── longest-increasing-path-in-a-matrix.py
 │   ├── 416.Partition-Equal-Subset-Sum
 │   │   ├── partition-equal-subset-sum.go
 │   │   └── partition-equal-subset-sum.py
@@ -216,4 +218,4 @@ Little bit of algorithms fun
 │       └── trapping-rain-water.py
 └── update-directory
 
-91 directories, 88 files
+92 directories, 89 files
