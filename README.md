@@ -75,10 +75,10 @@ Little bit of algorithms fun
 │   │   ├── bottom-up-unique-paths.py
 │   │   ├── unique-paths.go
 │   │   └── unique-paths.py
+│   ├── 72.Edit-Distance
+│   │   └── edit-distance.py
 │   └── 97.Interleaving-String
 │       └── interleaving-string.py
-├── 72.Edit-Distance
-│   └── edit-distance.py
 ├── arrays-and-hashing
 │   ├── 1.Two-Sum
 │   │   └── two-sum.py

@@ -10,18 +10,23 @@ class Solution:
         # 
         # 
         count = float('inf')
-        for i in range(start):
-            dp[0][i] = 1 # start can complete with empty string 
-            
-        for i in range(1, end):
-            for j in range(1, start):
+        
+        for i in range(end + 1):
+            dp[i][0] = i
+        
+        for j in range(start + 1):
+            dp[0][j] = j # start can complete with empty string 
+        
+        
+        for i in range(1, end + 1):
+            for j in range(1, start + 1):
                 if word1[j - 1] == word2[i - 1]:
                     dp[i][j] = dp[i - 1][j - 1]
                     
                 else:
                     replace = 1 + dp[i - 1][j - 1]
-                    add = 1 + dp[i - 1][j]
-                    delete = 1 + dp[i][j - 1]
+                    add = 1 + dp[i][j - 1] # add 
+                    delete = 1 + dp[i - 1][j]
                     dp[i][j] = min(replace, add, delete)
-                    
+    
         return dp[end][start]
